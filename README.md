@@ -19,9 +19,9 @@
     }
 
     $gabriel = [
-      'age' => 23,
+      'age' => 24,
       'location' => 'Brazil',
-      'currentJob' => 'Back-End Software Developer',
+      'currentJob' => 'Software Engineer',
       'education' => [
         new Education('Computer Network', 'Technical', 'CEFET-MG', 'Graduated'),
         new Education('Software Engineering', 'BS', 'PUC Minas', 'Graduated')
